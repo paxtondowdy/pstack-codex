@@ -1,6 +1,80 @@
-# pstack-codex — v0.1.0-alpha
+<h1 align="center">Pstack Codex</h1>
 
-A Codex-native port of [poteto's pstack](https://github.com/cursor/plugins/tree/main/pstack). It preserves pstack's engineering principles, skills, 22 playbooks, two agent roles, supporting assets, and original [MIT license](./LICENSE). This is an alpha release candidate; review the [changelog](./CHANGELOG.md) and [release audit](./docs/RELEASE-AUDIT.md).
+<p align="center">
+  <strong>Structured engineering for OpenAI Codex.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/pedowdy/pstack-codex/releases">
+    <img src="https://img.shields.io/github/v/release/pedowdy/pstack-codex?include_prereleases" alt="Release">
+  </a>
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
+  <img src="https://img.shields.io/badge/python-3.9%2B-blue" alt="Python 3.9+">
+  <img src="https://img.shields.io/badge/status-alpha-orange" alt="Alpha">
+</p>
+
+An independent Codex-native port of [poteto's pstack](https://github.com/cursor/plugins/tree/main/pstack), originally created by Lauren Tan.
+
+Pstack Codex brings structured engineering workflows, reusable skills, and custom agents to OpenAI Codex.
+
+| Skills | Playbooks | Custom agents | Execution modes |
+| :---: | :---: | :---: | :---: |
+| 59 | 22 | 2 | 3 |
+
+> **Early alpha:** This project is experimental. Review the [changelog](./CHANGELOG.md), [release audit](./docs/RELEASE-AUDIT.md), and [compatibility notes](./docs/COMPATIBILITY.md) before installing.
+
+## Why Pstack Codex?
+
+- Structured debugging and feature development.
+- Root-cause analysis rather than superficial fixes.
+- Evidence-based testing and verification.
+- Configurable agent delegation and review.
+- Safe, project-local installation and uninstallation.
+- No mandatory third-party Python dependencies.
+
+## Quick start
+
+Clone the alpha release:
+
+```sh
+git clone --branch v0.1.0-alpha https://github.com/pedowdy/pstack-codex.git
+cd pstack-codex
+```
+
+Review the installer scripts, then preview installation:
+
+```sh
+python3 scripts/install.py --project /absolute/path/to/project
+```
+
+Apply the reviewed installation:
+
+```sh
+python3 scripts/install.py --project /absolute/path/to/project --apply
+```
+
+Start a new Codex session in your target project and invoke:
+
+```text
+$setup-pstack
+```
+
+Then try:
+
+```text
+$poteto-mode investigate this bug, fix the root cause, and verify.
+```
+
+## Documentation
+
+| Resource | Description |
+| --- | --- |
+| [User guide](./docs/guide/README.md) | Learn the engineering workflows |
+| [Compatibility](./docs/COMPATIBILITY.md) | Supported and unsupported features |
+| [Benchmarks](./docs/BENCHMARKS.md) | Experimental comparisons |
+| [Testing](./docs/TESTING.md) | Validation and test coverage |
+| [Release audit](./docs/RELEASE-AUDIT.md) | Release readiness and limitations |
+| [Changelog](./CHANGELOG.md) | Version history |
 
 ## Install after review
 
@@ -53,6 +127,15 @@ The [guide](./docs/guide/README.md) covers prompting, design, implementation, ve
 
 ## Execution modes
 
+| Mode | Approach | Best suited for |
+| --- | --- | --- |
+| **Eco** | Usage-conscious workflow | Everyday development |
+| **Standard** | Selective independent review | Complex features and bugs |
+| **Max** | Full engineering workflow | Difficult investigations |
+
+All modes retain required verification and permission boundaries.
+
+
 Eco is the default and conserves usage. Standard adds selective independent scrutiny. Max runs the full original engineering workflow. All three preserve required tests, verification, and permission boundaries; they change the amount of process and review, not the evidence required to call work done. Delegate only when task complexity justifies it, including in Max.
 
 Choose a mode for one task:
@@ -90,6 +173,9 @@ Use `standard` or `max` for the other modes. A task override does not rewrite th
 
 ## Playbooks
 
+<details>
+<summary>View all 22 playbooks</summary>
+
 - [authoring a skill](./skills/poteto-mode/playbooks/authoring-a-skill.md)
 - [autonomous run](./skills/poteto-mode/playbooks/autonomous-run.md)
 - [autopilot full](./skills/poteto-mode/playbooks/autopilot-full.md)
@@ -113,7 +199,12 @@ Use `standard` or `max` for the other modes. A task override does not rewrite th
 - [visual parity](./skills/poteto-mode/playbooks/visual-parity.md)
 - [worktree cleanup](./skills/poteto-mode/playbooks/worktree-cleanup.md)
 
+</details>
+
 ## Skills
+
+<details>
+<summary>View all 59 skills</summary>
 
 - [`$architect`](./skills/architect/SKILL.md)
 - [`$arena`](./skills/arena/SKILL.md)
@@ -174,6 +265,8 @@ Use `standard` or `max` for the other modes. A task override does not rewrite th
 - [`$typescript-best-practices`](./skills/typescript-best-practices/SKILL.md)
 - [`$unslop`](./skills/unslop/SKILL.md)
 - [`$why`](./skills/why/SKILL.md)
+
+</details>
 
 ## Attribution
 
