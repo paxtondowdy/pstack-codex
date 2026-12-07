@@ -1,4 +1,4 @@
-[![CI](https://github.com/pedowdy/pstack-codex/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pedowdy/pstack-codex/actions/workflows/ci.yml)
+[![CI](https://github.com/paxtondowdy/pstack-codex/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paxtondowdy/pstack-codex/actions/workflows/ci.yml)
 
 <h1 align="center">Pstack Codex</h1>
 
@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pedowdy/pstack-codex/releases">
-    <img src="https://img.shields.io/github/v/release/pedowdy/pstack-codex?include_prereleases" alt="Release">
+  <a href="https://github.com/paxtondowdy/pstack-codex/releases">
+    <img src="https://img.shields.io/github/v/release/paxtondowdy/pstack-codex?include_prereleases" alt="Release">
   </a>
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
   <img src="https://img.shields.io/badge/python-3.9%2B-blue" alt="Python 3.9+">
@@ -39,7 +39,7 @@ Pstack Codex brings structured engineering workflows, reusable skills, and custo
 Clone the alpha release:
 
 ```sh
-git clone --branch v0.1.0-alpha https://github.com/pedowdy/pstack-codex.git
+git clone --branch v0.1.0-alpha https://github.com/paxtondowdy/pstack-codex.git
 cd pstack-codex
 ```
 
